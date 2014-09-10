@@ -3,7 +3,7 @@ that supports the execution of [http://www.daml.org/2003/11/swrl/ SWRL rules] us
 
 It also provides an [http://www.w3.org/TR/owl2-profiles/#OWL_2_RL OWL 2 RL]-based reasoner implementation in Drools.
 
-An associated [SWRL Drools Tab] component provides a graphical interface to this engine.
+An associated [https://github.com/protegeproject/swrlapi-drools-engine/wiki/SWRLDroolsTab SWRLDroolsTab] component provides a graphical interface to this engine.
 
 == Installation  ==
 
