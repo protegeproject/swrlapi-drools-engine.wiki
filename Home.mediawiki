@@ -3,11 +3,11 @@ that supports the execution of [http://www.daml.org/2003/11/swrl/ SWRL rules] us
 
 It also provides an [http://www.w3.org/TR/owl2-profiles/#OWL_2_RL OWL 2 RL]-based reasoner implementation in Drools.
 
-An associated [https://github.com/protegeproject/swrlapi-drools-engine/wiki/SWRLDroolsTab SWRLDroolsTab] component provides a graphical interface to this engine.
+An associated [https://github.com/protegeproject/swrlapi-drools-engine/wiki/SWRLDroolsTab SWRL Drools Tab] component provides a graphical interface to this engine.
 
 == Installation  ==
 
-The [http://protege.stanford.edu Protege]-based [https://github.com/protegeproject/swrltab-plugin SWRLTab Plugin] and the [XXX standalone SWRLTab] include this engine.
+The [http://protege.stanford.edu Protege]-based [https://github.com/protegeproject/swrltab-plugin SWRLTab Plugin] and the [https://github.com/protegeproject/swrltab/wiki standalone SWRLTab] include this engine.
 
 == Can I interact with the SWRLAPI Drools Engine at the Java API level?  ==
 
@@ -20,10 +20,8 @@ The following code snippet shows the creation of a Drools bridge.
 It assumes that you know how to create an instance of an OWL ontology using the [https://github.com/owlcs/owlapi OWLAPI].
 
 <tt>
-
-OWLModel owlModel = ... // Create using normal Protege-OWL mechanisms.
-
-SWRLRuleEngine ruleEngine = P3SWRLRuleEngineFactory.create("Drools", owlModel); 
+  OWLModel owlModel = ... // Create using normal Protege-OWL mechanisms.
+  SWRLRuleEngine ruleEngine = P3SWRLRuleEngineFactory.create("Drools", owlModel); 
 </tt>
 
 == Where can I get the source code for the SWRLAPI Drools Engine?  ==
