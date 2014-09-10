@@ -1,4 +1,4 @@
-The SWRLDroolsTab is a plug-in to the [https://github.com/protegeproject/swrlapi/wiki SWRLAPI]'s [XXX SWRLTab] that supports the execution of [http://www.daml.org/2003/11/swrl/ SWRL rules] using the [https://www.drools.org Drools rule engine]. It provides a graphical interface to interact with the [https://github.com/protegeproject/swrlapi-drools-engine/wiki SWRLAPI Drools Engine]. 
+The SWRLDroolsTab is a plug-in to the [https://github.com/protegeproject/swrlapi/wiki SWRLAPI]'s [SWRLTab XXX] that supports the execution of [http://www.daml.org/2003/11/swrl/ SWRL rules] using the [https://www.drools.org Drools rule engine]. It provides a graphical interface to interact with the [https://github.com/protegeproject/swrlapi-drools-engine/wiki SWRLAPI Drools Engine]. 
 
 === Installation  ===
 
@@ -36,7 +36,7 @@ See [XXX?SWRLTabOWL2RL here] for additional details on this subtab.
 
 === Where can I get the source code for the SWRLDroolsTab?  ===
 
-The source code is available in the [https://github.com/protegeproject/swrlapi-drools-engine SWRLAPI Driold Engine Git repository]. . 
+The source code is available in the [https://github.com/protegeproject/swrlapi-drools-engine SWRLAPI Drools Engine Git repository].
 
 === How can I build the SWRLDroolsTab?  ===
 
