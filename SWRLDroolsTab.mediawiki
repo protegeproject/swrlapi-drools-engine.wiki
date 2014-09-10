@@ -1,14 +1,14 @@
-The SWRLDroolsTab is a plug-in to the [https://github.com/protegeproject/swrlapi/wiki SWRLAPI]'s [SWRLTab XXX] that supports the execution of [http://www.daml.org/2003/11/swrl/ SWRL rules] using the [https://www.drools.org Drools rule engine]. It provides a graphical interface to interact with the [https://github.com/protegeproject/swrlapi-drools-engine/wiki SWRLAPI Drools Engine]. 
+The SWRL Drools Tab is a graphical environment provided by the [https://github.com/protegeproject/swrlapi/wiki SWRLAPI]'s that supports the execution of [http://www.daml.org/2003/11/swrl/ SWRL rules] using the [https://www.drools.org Drools rule engine]. It access to the [https://github.com/protegeproject/swrlapi-drools-engine/wiki SWRLAPI Drools Engine]. 
 
 === Installation  ===
 
-Part of the [SWRLTab] and [https://github.com/protegeproject/swrltab-plugin SWRLTab Plugin].
+This tab is part of the [https://github.com/protegeproject/swrltab/wiki standalone SWRLTab] and [https://github.com/protegeproject/swrltab-plugin SWRLTab Plugin].
 
 === Activation  ===
 
-When the [SWRLTab] is activated, the [XXX?SWRLEditorFAQ SWRL Editor] will display a list of icons for rule engines plugins that have registered themselves with the SWRLTab. These icons will be displayed on the top right of the SWRL rules table. The Drools tab is activated by pressing the "D" icon. 
+The [https://github.com/protegeproject/swrlapi/wiki/SWRLEditor SWRL Editor] will display a list of icons for registered rule engines. These icons will be displayed on the top right of the SWRL rules table. The Drools tab is activated by pressing the "D" icon. 
 
-When it is pressed, the SWRLDroolsTab will be displayed within the SWRLTab in a window under the SWRL Editor. 
+When it is pressed, the SWRL Drools Tab will be displayed in a window under the SWRL Editor. 
 
 If the tab successfully loads the Drools rule engine, it will display a series of tabbed sub windows that can be used to interact with Drools. If it fails, an error message will be displayed indicating that the Drools rule engine was not found. 
 
@@ -18,27 +18,27 @@ Pressing the "D" icon again will hide the tab and deactivate the Drools tab. Not
 
 The interaction between OWL and the Drools rule engine is user-driven. The user controls when OWL knowledge and SWRL rules are transferred to Drools, when inference is performed using that knowledge and rules, and when the resulting inferences are transferred back to the source ontology.
 
-The SWRLDroolsTab has subtabs that can be used to control and review this interaction. The primary tab is the Drools Control tab, which provides the control functionality. It provides a status window to display a record of the interaction between the user and Drools and three buttons to control the knowledge transfer and inference process. 
+The SWRL Drools Tab has subtabs that can be used to control and review this interaction. The primary tab is the Drools Control tab, which provides the control functionality. It provides a status window to display a record of the interaction between the user and Drools and three buttons to control the knowledge transfer and inference process. 
 
 The button marked "OWL+SWRL->Drools" will transfer all SWRL rules and appropriate OWL knowledge to the Drools rule engine. The status window will indicate the number of rules and OWL axioms that have been transferred. Pressing the button again will clear all previously transferred knowledge in Drools and will reinitate the transfer process. 
 
-The "Inferred Axioms" sub tab in the SWRLDroolsTab can be used to examine the OWL axioms that have been transferred to Drools. 
+The "Inferred Axioms" sub tab in the SWRL Drools Tab can be used to examine the OWL axioms that have been transferred to Drools. 
 
 The "Run Drools" button can then be pressed to initiate the inference process. When pressed, Drools will run its inference engine and possibly generate new knowledge. This inferred knowledge can be reviewed in the "Inferred Axioms" subtab. 
 
 At that point, this inferred knowledge can be passed back to OWL by pressing the "Drools->OWL" button. 
 
-=== What reasoner does the SWRLDroolsTab use?  ===
+=== What reasoner does the SWRL Drools Tab use?  ===
 
 The Drools tab uses an OWL 2 RL-based reasoner.
 The 'OWL 2 RL' subtab within the SWRLDroolsTab provides control of this reasoner.
-See [XXX?SWRLTabOWL2RL here] for additional details on this subtab. 
+See [https://github.com/protegeproject/swrlapi/wiki/OWL2RLTab here] for additional details on this subtab. 
 
 === Where can I get the source code for the SWRLDroolsTab?  ===
 
 The source code is available in the [https://github.com/protegeproject/swrlapi-drools-engine SWRLAPI Drools Engine Git repository].
 
-=== How can I build the SWRLDroolsTab?  ===
+=== How can I build the SWRL Drools Tab?  ===
 
-The SWRLDroolsTab is part of the SWRLAPI Drools Engine which can be downloaded from its [https://github.com/protegeproject/swrlapi-drools-engine Git repository]. 
+The SWRL Drools Tab is part of the SWRLAPI Drools Engine which can be downloaded from its [https://github.com/protegeproject/swrlapi-drools-engine Git repository]. 
 
