@@ -7,7 +7,7 @@ An associated [https://github.com/protegeproject/swrlapi-drools-engine/wiki/SWRL
 
 == Installation  ==
 
-The [http://protege.stanford.edu Protege]-based [https://github.com/protegeproject/swrltab-plugin SWRLTab Plugin] includes this engine.
+The [http://protege.stanford.edu Protege]-based [https://github.com/protegeproject/swrltab-plugin SWRLTab Plugin] and the [XXX standalone SWRLTab] include this engine.
 
 == Can I interact with the SWRLAPI Drools Engine at the Java API level?  ==
 
