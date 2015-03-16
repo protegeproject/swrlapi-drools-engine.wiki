@@ -36,9 +36,9 @@ See [https://github.com/protegeproject/swrlapi/wiki/OWL2RLTab here] for addition
 
 === Where can I get the source code for the SWRLDroolsTab?  ===
 
-The source code is available in the [https://github.com/protegeproject/swrlapi-drools-engine SWRLAPI Drools Engine Git repository].
+The SWRL Drools Tab is part of the SWRLAPI Drools Engine. Its source code is available in the [https://github.com/protegeproject/swrlapi-drools-engine SWRLAPI Drools Engine Git repository].
 
 === How can I build the SWRL Drools Tab?  ===
 
-The SWRL Drools Tab is part of the SWRLAPI Drools Engine which can be downloaded from its [https://github.com/protegeproject/swrlapi-drools-engine Git repository]. 
+The SWRL Drools Tab is part of the SWRLAPI Drools Engine. See the top level project '''README.md''' file for a description of building this engine.
 
