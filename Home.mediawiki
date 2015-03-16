@@ -7,7 +7,7 @@ An associated [https://github.com/protegeproject/swrlapi-drools-engine/wiki/SWRL
 
 == Installation  ==
 
-The [http://protege.stanford.edu Protege]-based [https://github.com/protegeproject/swrltab-plugin SWRLTab Plugin] and the [https://github.com/protegeproject/swrltab/wiki standalone SWRLTab] include this engine.
+The [http://protege.stanford.edu Protege]-based [https://github.com/protegeproject/swrltab-plugin SWRLTab Plugin] and the [https://github.com/protegeproject/swrltab/wiki standalone SWRLTab] automatically include this engine so it does not need to be installed separately.
 
 == Can I interact with the SWRLAPI Drools Engine at the Java API level?  ==
 
@@ -21,7 +21,7 @@ It assumes that you know how to create an instance of an OWL ontology using the 
 
  
  OWLModel owlModel = ... // Create using normal Protege-OWL mechanisms.
- SWRLRuleEngine ruleEngine = P3SWRLRuleEngineFactory.create("Drools", owlModel); 
+ SWRLRuleEngine ruleEngine = P4SWRLRuleEngineFactory.create("Drools", owlModel); 
 
 == Where can I get the source code for the SWRLAPI Drools Engine?  ==
 
