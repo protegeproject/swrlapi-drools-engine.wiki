@@ -3,7 +3,7 @@ that supports the execution of [http://www.daml.org/2003/11/swrl/ SWRL rules] us
 
 It also provides an [http://www.w3.org/TR/owl2-profiles/#OWL_2_RL OWL 2 RL]-based reasoner implementation in Drools.
 
-An associated [https://github.com/protegeproject/swrlapi-drools-engine/wiki/SWRLDroolsTab SWRL Drools Tab] component provides a graphical interface to this engine.
+An embedded [https://github.com/protegeproject/swrlapi-drools-engine/wiki/SWRLDroolsTab SWRL Drools Tab] component provides a graphical interface to this engine.
 
 == Installation  ==
 
@@ -29,5 +29,4 @@ The source code is available in the  [https://github.com/protegeproject/swrlapi-
 
 == How can I build the SWRLAPI Drools Engine?  ==
 
-The SWRLAPI Drools Engine can be downloaded from the [https://github.com/protegeproject/swrlapi-drools-engine SWRL Drools Engine Git Repository]. 
-The root of the download directory has an [http://maven.apache.org Maven] build file that can be used to compile it.  
+See the top level project '''README.md''' file for a description of building this engine.
