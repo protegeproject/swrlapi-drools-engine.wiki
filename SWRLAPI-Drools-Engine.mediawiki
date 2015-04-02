@@ -21,7 +21,7 @@ It assumes that you know how to create an instance of an OWL ontology using the 
 
  
  OWLOntology owlOntology = ... // Create using normal Protege mechanisms.
-<<TBD>>
+ TBD
 
 == Where can I get the source code for the SWRLAPI Drools Engine?  ==
 
