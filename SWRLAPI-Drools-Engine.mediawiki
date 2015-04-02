@@ -19,6 +19,7 @@ However, interaction with the bridge should be same irrespective of the underlyi
 The following code snippet shows the creation of a Drools-backed SWRL rule engine using the SWRLAPI. 
 It assumes that you know how to create an instance of an OWL ontology using the [https://github.com/owlcs/owlapi OWLAPI].
 
+ 
  OWLOntology owlOntology = ... // Create using normal OWLAPI mechanisms
  
  SWRLAPIOWLOntology swrlapiOntology = SWRLAPIFactory.createSWRLAPIOWLOntology(owlOntology);
