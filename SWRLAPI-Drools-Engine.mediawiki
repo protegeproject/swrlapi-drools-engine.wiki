@@ -16,13 +16,14 @@ A bridge mechanism is provided by the SWRLAPI to allow interaction between an OW
 This mechanism is described [https://github.com/protegeproject/swrlapi/wiki/SWRLRuleEngineBridge here]. This bridge is specialized for each rule engine implementation. 
 However, interaction with the bridge should be same irrespective of the underlying rule engine implementation. 
 
-The following code snippet shows the creation of a Drools bridge. 
+The following code snippet shows the creation of a Drools-backed SWRL rule engine using the SWRLAPI. 
 It assumes that you know how to create an instance of an OWL ontology using the [https://github.com/owlcs/owlapi OWLAPI].
 
+ OWLOntology owlOntology = ... // Create using normal OWLAPI mechanisms
  
- OWLOntology owlOntology = ... // Create using normal Protege mechanisms
+ SWRLAPIOWLOntology swrlapiOntology = SWRLAPIFactory.createSWRLAPIOWLOntology(owlOntology);
  
- TODO
+ SWRLRuleEngine ruleEngine = SWRLAPIFactory.createSWRLRuleEngine(swrlapiOWLOntology);
 
 == Where can I get the source code for the SWRLAPI Drools Engine?  ==
 
