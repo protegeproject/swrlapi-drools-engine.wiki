@@ -20,8 +20,9 @@ The following code snippet shows the creation of a Drools bridge.
 It assumes that you know how to create an instance of an OWL ontology using the [https://github.com/owlcs/owlapi OWLAPI].
 
  
- OWLOntology owlOntology = ... // Create using normal Protege mechanisms.
- TBD
+ OWLOntology owlOntology = ... // Create using normal Protege mechanisms
+ 
+ TODO
 
 == Where can I get the source code for the SWRLAPI Drools Engine?  ==
 
