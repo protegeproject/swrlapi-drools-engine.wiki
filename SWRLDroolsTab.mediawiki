@@ -2,7 +2,7 @@ The SWRL Drools Tab is a graphical environment provided by the [https://github.c
 
 === Installation  ===
 
-This tab is included as part of the [https://github.com/protegeproject/swrltab/wiki standalone SWRLTab] and [https://github.com/protegeproject/swrltab-plugin SWRLTab Plugin] so does not need to be installed separately.
+This tab is included as part of the [https://github.com/protegeproject/swrltab/wiki standalone SWRLTab] and by the [https://github.com/protegeproject/swrltab-plugin SWRLTab Plugin] so does not need to be installed separately.
 
 === Activation  ===
 
