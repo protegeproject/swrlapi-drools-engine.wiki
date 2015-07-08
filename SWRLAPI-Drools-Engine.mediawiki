@@ -20,11 +20,9 @@ The following code snippet shows the creation of a Drools-backed SWRL rule engin
 It assumes that you know how to create an instance of an OWL ontology using the [https://github.com/owlcs/owlapi OWLAPI].
 
  
- OWLOntology owlOntology = ... // Create using normal OWLAPI mechanisms
+ OWLOntology ontology = ... // Create using normal OWLAPI mechanisms
  
- SWRLAPIOWLOntology swrlapiOntology = SWRLAPIFactory.createSWRLAPIOWLOntology(owlOntology);
- 
- SWRLRuleEngine ruleEngine = swrlapiOntology.createSWRLRuleEngine(DroolsFactory.getSWRLRuleEngineCreator());
+ SWRLRuleEngine ruleEngine = swrlapiOntology.createSWRLRuleEngine(ontology);
 
 == Where can I get the source code for the SWRLAPI Drools Engine?  ==
 
