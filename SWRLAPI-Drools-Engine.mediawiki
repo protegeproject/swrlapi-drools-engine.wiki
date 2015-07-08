@@ -22,7 +22,7 @@ It assumes that you know how to create an instance of an OWL ontology using the 
  
  OWLOntology ontology = ... // Create using normal OWLAPI mechanisms
  
- SWRLRuleEngine ruleEngine = swrlapiOntology.createSWRLRuleEngine(ontology);
+ SWRLRuleEngine ruleEngine = SWRLAPIFactory.createSWRLRuleEngine(ontology);
 
 == Where can I get the source code for the SWRLAPI Drools Engine?  ==
 
